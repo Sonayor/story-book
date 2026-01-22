@@ -1,0 +1,4 @@
+Welcome to chapter 2 of our story 
+here we learn how to send out file to stagging area
+first we using the command line git status, which does check the status of our file 
+secondly we add it to the stagging area
